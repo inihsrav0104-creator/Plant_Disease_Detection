@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🌿 Plant Disease Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌿 Plant Disease Detection</h1>
+
+    <!-- Image Upload -->
+    <div class="card">
+        <h2>Upload Plant Image</h2>
+        <input type="file" id="imageInput">
+        <button onclick="predict()">Predict</button>
+
+        <div id="result"></div>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="card">
+        <h2>💬 Plant Chatbot</h2>
+        <input type="text" id="chatInput" placeholder="Ask about plant diseases...">
+        <button onclick="askBot()">Ask</button>
+
+        <div id="chatResult"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
